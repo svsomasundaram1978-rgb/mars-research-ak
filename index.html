@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mars Research Hub</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0d1117;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px;
+    background:linear-gradient(to right,#8B0000,#FF4500);
+}
+
+header h1{
+    font-size:3rem;
+}
+
+section{
+    padding:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:#161b22;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(255,69,0,0.3);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#161b22;
+}
+
+button{
+    background:#ff4500;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff6a33;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Mars Research Hub</h1>
+    <p>Exploring the Red Planet</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>About Mars</h2>
+        <p>
+            Mars is the fourth planet from the Sun and is often called
+            the Red Planet due to its reddish appearance.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Research Goals</h2>
+        <ul>
+            <li>Search for signs of ancient life</li>
+            <li>Study Martian climate</li>
+            <li>Analyze soil and rocks</li>
+            <li>Prepare for future human missions</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Latest Discoveries</h2>
+        <p id="discovery">
+            Scientists continue to study evidence of water that once flowed on Mars.
+        </p>
+        <button onclick="changeDiscovery()">
+            Show New Discovery
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mars Research Hub | Created by Anish</p>
+</footer>
+
+<script>
+function changeDiscovery(){
+    const discoveries = [
+        "Ancient river channels found on Mars.",
+        "Evidence suggests Mars once had lakes.",
+        "Perseverance rover collected rock samples.",
+        "Scientists detected organic molecules."
+    ];
+
+    let random =
+    discoveries[Math.floor(Math.random()*discoveries.length)];
+
+    document.getElementById("discovery").innerText = random;
+}
+</script>
+
+</body>
+</html>
